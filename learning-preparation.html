@@ -22,23 +22,23 @@
 <li>На <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0">странице .NET 10</a> найдите SDK → Windows → x64 и установите SDK, если он ещё отсутствует. В новом окне PowerShell выполните <code>dotnet --list-sdks</code>. Для основного маршрута в списке должна быть версия 10.0.x.</li>
 <li>Откройте Visual Studio 2026 и проверьте наличие шаблонов Windows Forms App, WPF Application и ASP.NET Core Empty для C#.</li>
 </ol>
-<figure><a href="materials/screenshots/setup/vs-community.png"><img alt="Раздел Community на официальной странице загрузки Visual Studio" loading="lazy" src="materials/screenshots/setup/vs-community.png"/></a></figure>
-<figure><a href="materials/screenshots/setup/sdk10.png"><img alt="Список загрузок SDK .NET 10 для Windows" loading="lazy" src="materials/screenshots/setup/sdk10.png"/></a></figure>
+<figure><a href="vs-community.png"><img alt="Раздел Community на официальной странице загрузки Visual Studio" loading="lazy" src="vs-community.png"/></a></figure>
+<figure><a href="sdk10.png"><img alt="Список загрузок SDK .NET 10 для Windows" loading="lazy" src="sdk10.png"/></a></figure>
 </section>
 
 <section id="postgresql">
 <h2>WPF и PostgreSQL</h2>
 <p>На <a href="https://www.postgresql.org/download/windows/">странице PostgreSQL для Windows</a> нажмите Download the installer. Выберите Windows x86-64. В установщике отметьте PostgreSQL Server, pgAdmin 4 и Command Line Tools. Запишите пароль <code>postgres</code> и выбранный порт, обычно 5432. В pgAdmin откройте зарегистрированный локальный сервер и раскройте Databases.</p>
-<figure><a href="materials/screenshots/setup/postgres.png"><img alt="Выбор установщика PostgreSQL для Windows x86-64" loading="lazy" src="materials/screenshots/setup/postgres.png"/></a></figure>
+<figure><a href="postgres.png"><img alt="Выбор установщика PostgreSQL для Windows x86-64" loading="lazy" src="postgres.png"/></a></figure>
 <p>Если при импорте, выгрузке или восстановлении pgAdmin показывает <strong>Utility file not found</strong>, откройте <strong>Preferences → Paths → Binary paths</strong>. В блоке <strong>PostgreSQL Binary Path</strong> в строке своей версии укажите папку <code>bin</code> установленного PostgreSQL, например <code>C:\Program Files\PostgreSQL\18\bin</code>. Нажмите <strong>Validate</strong> и проверьте, что в окне появились версии <code>pg_dump</code>, <code>pg_restore</code> и <code>psql</code>. Нажмите <strong>OK</strong>, затем <strong>Save</strong> и повторите действие.</p>
 </section>
 <section id="tools">
 <h2>Диаграмма, документы и проверка API</h2>
 <p>На <a href="https://github.com/jgraph/drawio-desktop/releases/latest">странице diagrams.net Desktop</a> откройте Assets. Скачайте установщик <code>draw.io-…-windows-installer.exe</code> или переносимый архив <code>draw.io-…-windows.zip</code>. Извлеките весь ZIP в отдельную папку и откройте <code>draw.io.exe</code>. Создайте пустую диаграмму и проверьте меню File → Export as → PDF.</p>
-<figure><a href="materials/screenshots/setup/drawio.png"><img alt="Файлы выпуска diagrams.net Desktop в разделе Assets" loading="lazy" src="materials/screenshots/setup/drawio.png"/></a></figure>
+<figure><a href="drawio.png"><img alt="Файлы выпуска diagrams.net Desktop в разделе Assets" loading="lazy" src="drawio.png"/></a></figure>
 <p>На <a href="https://www.postman.com/downloads/">странице Postman</a> нажмите Windows x64 и установите приложение. До отключения интернета откройте рабочую область, разрешённую для тренировки, и проверьте кнопку Import. На экзамене используйте подготовленный площадкой стенд и выданную учётную запись, если вход обязателен.</p>
 <p>Для прогона коллекции без рабочей области заранее скачайте <a href="https://dl-cli.pstmn.io/download/latest/win64">Postman CLI для Windows x64 (ZIP)</a>. Распакуйте ZIP в папку <code>postman-cli</code>. Сохраните вместе <code>postman-cli.exe</code> и папку <code>lib</code>. Команды запуска своего локального файла приведены в задании 5.</p>
-<figure><a href="materials/screenshots/setup/postman.png"><img alt="Официальная загрузка Postman для Windows" loading="lazy" src="materials/screenshots/setup/postman.png"/></a></figure>
+<figure><a href="postman%20%282%29.png"><img alt="Официальная загрузка Postman для Windows" loading="lazy" src="postman%20%282%29.png"/></a></figure>
 <p>Проверьте, что открываются DOCX, XLSX, PDF и RAR. Если нужно, скачайте <a href="https://www.libreoffice.org/download/?lang=en-US">LibreOffice</a> и <a href="https://www.7-zip.org/download.html">7-Zip</a> для Windows x64.</p>
 </section>
 <section id="development">
