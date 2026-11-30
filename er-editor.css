@@ -5,3 +5,33 @@
 .er-stage-list{display:grid;gap:12px;margin:16px 0}.er-stage-card h3{margin:5px 0}.er-stage-card p{margin:6px 0 14px}.er-stage-card .actions{flex-wrap:wrap}.er-intro .er-reference{height:360px}.er-intro .er-reference .er-board{min-width:100%}
 
 .er-flags{flex-wrap:wrap;gap:8px}.er-key{width:66px;font-size:9px}
+
+/* 3.6: more room for the drawing; board on the left, editing on the right. */
+.er-editor-shell{--er-height:600px;container-type:inline-size;min-width:0}
+.er-editor-shell .er-workspace{grid-template-columns:minmax(0,1fr) minmax(240px,300px);align-items:start}
+.er-editor-shell .er-inspector{grid-row:auto;max-height:calc(var(--er-height) + 50px);overflow:auto;overscroll-behavior:contain}
+.er-editor-shell .er-scroll{height:var(--er-height)}
+.er-canvas-caption{align-items:center;flex-wrap:wrap}
+.er-height-control{display:flex;gap:5px;align-items:center;font-size:11px;color:var(--muted)}
+.er-height-control input{width:80px;accent-color:var(--accent)}
+.er-zoom-tools{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.er-zoom-tools input{width:88px;accent-color:var(--accent)}
+.er-zoom-tools output{min-width:40px;font-variant-numeric:tabular-nums}
+.er-field-edit>.er-field-row{gap:7px;padding:9px 0}
+.er-field-name{display:flex;align-items:center;gap:6px;width:100%;min-width:0}
+.er-field-name code{flex:1;min-width:0;overflow-wrap:anywhere}
+.er-field-row .er-rename-field-form{width:100%;min-width:0}
+.er-rename-actions{display:flex;flex-wrap:wrap;gap:6px}
+.er-editor-shell [hidden]{display:none!important}
+.er-focus-check{display:none}
+.er-editor-shell.er-expanded{position:fixed;inset:0;z-index:100;background:var(--bg);padding:12px;overflow:auto;display:flex;flex-direction:column;container-type:inline-size}
+.er-expanded .er-toolbar{position:sticky;top:0;z-index:2;flex:none;margin-bottom:8px}
+.er-expanded .er-workspace{flex:1;min-height:0;grid-template-columns:minmax(0,1fr) minmax(260px,330px);align-items:stretch}
+.er-expanded .er-canvas-panel{display:flex;flex-direction:column;min-height:0}
+.er-expanded .er-scroll{flex:1;height:auto;min-height:260px}
+.er-expanded .er-inspector{max-height:none;min-height:0}
+.er-expanded .er-height-control{display:none}
+.er-expanded .er-focus-check{display:inline-flex}
+body:has(.er-expanded){overflow:hidden}
+body:has(.er-expanded) #toast{z-index:110}
+@container (max-width:620px){.er-editor-shell .er-workspace{grid-template-columns:minmax(0,1fr)}.er-editor-shell .er-inspector{grid-row:auto;max-height:none}.er-expanded .er-workspace{display:flex;flex-direction:column;flex:none}.er-expanded .er-scroll{height:55dvh;flex:none}.er-expanded .er-inspector{overflow:visible}.er-expanded .er-toolbar{position:static}.er-zoom-tools input{width:70px}}
